@@ -7,9 +7,9 @@ by breaking down 32 bit binary into groups.
 you can directly go to the live page for this repo at "https://big-bad-dev.github.io/arm.jonpalmisc.com".
 but it has some issues rendering the stylesheets, which i am very lazy to fix.
 I moved all the files from the directory `./latest_aarch64/` to the root of the folder to have all the linking work nicely
-without me manually edit them. (only index.html was on root. rest was inside "./latest_aarch64/").
+without me manually edit them. (only index.html was on root. rest was inside `./latest_aarch64/`).
 this does work with all http servers too.
-_ _ 
+<br>
 example with nodejs + npm:
 ```
 $ npm i -g serve
