@@ -6,8 +6,9 @@ it breaks down every 32 bit binary instructions into chunks and describes them.<
 ## view the snapshot 
 you can directly go to the live page for this repo [here..](https://big-bad-dev.github.io/arm.jonpalmisc.com)<br>
 The search function is broken though. just use `find in page` from your browser to search for CPU instructions.
+it can be run locally with any http server. you can a example below 👇🏻
 
-### example with nodejs + npm
+### run with nodejs
 install a server:
 ```
 $ npm i -g serve
